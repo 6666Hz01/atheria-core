@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0e14">
+<link rel="manifest" href="manifest.json">
+<title>Sauron</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{background:#080b11;color:#e8eef7;font-family:-apple-system,system-ui,sans-serif;padding:20px;padding-bottom:40px;min-height:100vh;background-image:radial-gradient(ellipse 60% 40% at 50% 0%,rgba(232,184,74,.10),transparent 60%),linear-gradient(180deg,#080b11,#0a0e14)}
+h1{color:#e8b84a;font-size:16px;letter-spacing:3px;font-weight:800;margin-bottom:4px}
+.sub{color:#5a6b85;font-size:10px;letter-spacing:1.5px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px}
+.card{background:#0f141c;border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:16px 14px;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;top:0;right:0;width:3px;height:100%;background:#7fdbca;opacity:.7}
+.card .v{font-size:30px;font-weight:800;color:#7fdbca;font-variant-numeric:tabular-nums;letter-spacing:-1px;line-height:1}
+.card .l{font-size:9px;color:#5a6b85;letter-spacing:1.5px;text-transform:uppercase;margin-top:6px}
+.card.gold::before{background:#e8b84a}
+.card.gold .v{color:#e8b84a}
+.card.warn::before{background:#ffb454}
+.card.warn .v{color:#ffb454}
+.card.purple::before{background:#9d7cff}
+.card.purple .v{color:#9d7cff}
+.btn{width:100%;padding:13px;border:none;border-radius:10px;background:linear-gradient(135deg,#e8b84a,#a88536);color:#000;font-size:13px;font-weight:800;cursor:pointer;margin-bottom:14px;letter-spacing:.5px;font-family:inherit}
+.btn:active{transform:scale(.98)}
+.task{background:#0f141c;border:1px solid rgba(255,255,255,.06);border-radius:10px;padding:12px;margin-bottom:8px}
+.task-id{color:#e8b84a;font-weight:700;font-size:11px;letter-spacing:.5px;margin-bottom:4px}
+.task-goal{color:#e8eef7;line-height:1.5;font-size:12px}
+.empty{text-align:center;color:#5a6b85;padding:40px 20px;font-size:12px}
+.section{font-size:10px;color:#5a6b85;letter-spacing:2px;text-transform:uppercase;margin:16px 0 10px}
+</style>
+</head>
+<body>
+<h1>👁 SAURON</h1>
+<div class="sub" id="sub">loading...</div>
+<button class="btn" onclick="load()">🔄 بروزرسانی</button>
+<div class="grid">
+<div class="card gold"><div class="v" id="done">—</div><div class="l">DONE</div></div>
+<div class="card"><div class="v" id="arts">—</div><div class="l">ARTIFACTS</div></div>
+<div class="card warn"><div class="v" id="total">—</div><div class="l">TOTAL</div></div>
+<div class="card purple"><div class="v" id="rev">$0</div><div class="l">REVENUE</div></div>
+</div>
+<div class="section">Recent Tasks</div>
+<div id="list"><div class="empty">loading...</div></div>
+<script>
+async function load(){
+  try{
+    const r=await fetch('state.json?t='+Date.now(),{cache:'no-store'});
+    const s=await r.json();
+    document.getElementById('done').textContent=s.tasks_done||0;
+    document.getElementById('arts').textContent=s.artifacts||0;
+    document.getElementById('total').textContent=s.total_tasks||0;
+    document.getElementById('rev').textContent='$'+(s.revenue||0);
+    document.getElementById('sub').textContent=s.ts_human||'—';
+    const tasks=s.recent_tasks||[];
+    if(!tasks.length){document.getElementById('list').innerHTML='<div class="empty">هنوز تسکی نیست</div>';return;}
+    document.getElementById('list').innerHTML=tasks.map(t=>'<div class="task"><div class="task-id">#'+t.id+' · '+(t.dept||'gen')+' · '+(t.sauron_status||'pending')+'</div><div class="task-goal">'+(t.goal||'').substring(0,150)+'</div></div>').join('');
+  }catch(e){
+    document.getElementById('sub').textContent='خطا: '+e.message;
+    document.getElementById('list').innerHTML='<div class="empty">state.json پیدا نشد</div>';
+  }
+}
+load();
+setInterval(load,30000);
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script>
+</body>
+</html>

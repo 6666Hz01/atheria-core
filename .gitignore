@@ -1,4 +1,10 @@
-atheria_env/
-*.pyc
+atheria.log
+atheria.db-wal
+atheria.db-shm
+backups/
+logs/
+workspace/*.mp3
 __pycache__/
+*.pyc
 .env
+0

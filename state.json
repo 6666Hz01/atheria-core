@@ -1,0 +1,103 @@
+{
+  "ts": 1795798598.8016758,
+  "ts_human": "2026-11-27 20:26:38",
+  "total_tasks": 146,
+  "tasks_done": 42,
+  "tasks_awaiting": 0,
+  "chat_skipped": 0,
+  "artifacts": 42,
+  "revenue": 0,
+  "status": "ACTIVE",
+  "recent_tasks": [
+    {
+      "id": 146,
+      "goal": "/approve",
+      "dept": "voice",
+      "sauron_status": null
+    },
+    {
+      "id": 145,
+      "goal": "/approve",
+      "dept": "voice",
+      "sauron_status": null
+    },
+    {
+      "id": 144,
+      "goal": "/approve",
+      "dept": "voice",
+      "sauron_status": null
+    },
+    {
+      "id": 143,
+      "goal": "/approve",
+      "dept": "voice",
+      "sauron_status": null
+    },
+    {
+      "id": 142,
+      "goal": "/approve",
+      "dept": "voice",
+      "sauron_status": null
+    },
+    {
+      "id": 141,
+      "goal": "/approve",
+      "dept": "voice",
+      "sauron_status": null
+    },
+    {
+      "id": 140,
+      "goal": "/approve",
+      "dept": "voice",
+      "sauron_status": null
+    },
+    {
+      "id": 139,
+      "goal": "/approve",
+      "dept": "voice",
+      "sauron_status": null
+    },
+    {
+      "id": 138,
+      "goal": "/approve",
+      "dept": "voice",
+      "sauron_status": null
+    },
+    {
+      "id": 137,
+      "goal": "/approve",
+      "dept": "voice",
+      "sauron_status": null
+    },
+    {
+      "id": 136,
+      "goal": "/approve",
+      "dept": "voice",
+      "sauron_status": null
+    },
+    {
+      "id": 135,
+      "goal": "/approve",
+      "dept": "voice",
+      "sauron_status": null
+    },
+    {
+      "id": 134,
+      "goal": "/eye\n/council هدف: معماری کهکشان چندلایه امپراتوری",
+      "dept": "voice",
+      "sauron_status": null
+    },
+    {
+      "id": 133,
+      "goal": "/council هدف: اولین محصول منحصربه‌فرد امپراتوری برای بازار فناوری",
+      "dept": "voice",
+      "sauron_status": null
+    },
+    {
+      "id": 132,
+      "goal": "ی تجزیه و تحلیل کوتاه از مطالبی که تا الان کار کردیم و شناختی که از من داری بهم بده",
+      "dept": "research",
+      "sauron_status": "DONE"
+    }
+  ]
+}
