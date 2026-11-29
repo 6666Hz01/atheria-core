@@ -1,15 +1,433 @@
 {
   "schema_version": 1,
-  "generated_at": 1795911771.0113578,
+  "generated_at": 1795915169.8461173,
   "engine": "deterministic_offline",
-  "db": {
-    "tasks": 146,
-    "knowledge": 132,
-    "proposals_draft": 31,
-    "integrity": "ok"
-  },
+  "tasks": [
+    {
+      "id": 146,
+      "dept": "voice",
+      "title": "/approve",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 145,
+      "dept": "voice",
+      "title": "/approve",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 144,
+      "dept": "voice",
+      "title": "/approve",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 143,
+      "dept": "voice",
+      "title": "/approve",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 142,
+      "dept": "voice",
+      "title": "/approve",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 141,
+      "dept": "voice",
+      "title": "/approve",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 140,
+      "dept": "voice",
+      "title": "/approve",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 139,
+      "dept": "voice",
+      "title": "/approve",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 138,
+      "dept": "voice",
+      "title": "/approve",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 137,
+      "dept": "voice",
+      "title": "/approve",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 136,
+      "dept": "voice",
+      "title": "/approve",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 135,
+      "dept": "voice",
+      "title": "/approve",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 134,
+      "dept": "voice",
+      "title": "/eye\n/council هدف: معماری کهکشان چندلایه امپراتوری",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 133,
+      "dept": "voice",
+      "title": "/council هدف: اولین محصول منحصربه‌فرد امپراتوری برای بازار فناوری",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 132,
+      "dept": "research",
+      "title": "ی تجزیه و تحلیل کوتاه از مطالبی که تا الان کار کردیم و شناختی که از من داری بهم بده",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 131,
+      "dept": "ops",
+      "title": "فعلا روی افزایش قدرت عملکرد و دانشت با توجه به اهدافی که داریم تمرکز کن و کار کن و خودتو برای ارتقا در یک سطح فوق حرفه ای آماده کن منابع مورد نیاز دانلود کن و بستر برای اجرای بروزرسانی و تغییرات و اصلاحات آماده کن",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 130,
+      "dept": "voice",
+      "title": "کارهایی که در حال حاضر می تونی انجام بده بقیه هم بزار بعدا براش ی فکری می کنم",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 129,
+      "dept": "voice",
+      "title": "کارهای لازم انجام بده خودکار بصورت رایگان در سریعترین زمان شبکه دیجیتال بسازی",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 128,
+      "dept": "voice",
+      "title": "چقدر دیگه نیاز تا به ابر هوش و ساخت امپراطوری برسی ؟",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 127,
+      "dept": "voice",
+      "title": "تمام اینا رو یاد بگیر",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 126,
+      "dept": "code",
+      "title": "از منابع معتبر و بروز دانش‌های مورد نیاز برای ساخت امپراطوری پردازش و تحلیل و بررسی کن ببین کدوما با اهداف ما جور در میاد بهترینها انتخاب کن طبق همچنان ارتقا بدمت تا مدل هوش و پردازش عملکردت بالاتر بره",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 125,
+      "dept": "voice",
+      "title": "در حال حاضر به اینترنت چقدر دسترسی داری تو گوگل می تونی سرچ کنی؟",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 124,
+      "dept": "voice",
+      "title": "چرا؟",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 123,
+      "dept": "code",
+      "title": "کلا ی کد بنویس تو termux بزنم خودت به اینا وصلشی دسترسی باز داشته باشی اینکارا انجام بدی",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 122,
+      "dept": "code",
+      "title": "الان ی کد بنویس دسترسی تو رو به termux بدم و خودتو طبق تایید و نظارت من با این پلنی که فرستادم ارتقا بدی و امپراطوری بسازی",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 121,
+      "dept": "ops",
+      "title": "این نقشه دقیقاً روی هسته فعلی atheria.py سوار می‌شود، از همه ایده‌های قبلی (Instagram + تاریخچه) استفاده می‌کند و از بهترین ابزارهای روز ۲۰۲۶ بهره می‌برد تا در کوتاه‌ترین زمان ممکن به یک سیستم ابرهوش تحت فرمان تو برسی.\n\nاگر موافقی، همین الان از فاز ۰ شروع می‌کنیم. بگو وضعیت فعلی Termux/atheria_live چطور است (خروجی ls و tail log) تا قدم بعدی دقیق را بگویم.",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 120,
+      "dept": "code",
+      "title": "### اصول طلایی (از تاریخچه پروژه + ایده‌های روز)\n- هسته atheria.py کاملاً immutable می‌ماند. هر تغییری فقط از مسیر /upgrade → /approve → /apply و در workspace/.\n- Single-process + SQLite + pulse_loop حفظ می‌شود (پایداری > سرعت کور).\n- رشد خودکار فقط از طریق proposalها و تأیید تو.\n- استفاده حداکثری از ابزارهای آماده ۲۰۲۶ تا چرخ را دوباره نسازیم.\n- درآمدزایی و خودگستری از روز اول در نقشه گنجانده شده (self-sovereign agent pattern با HITL).\n\n### منابع و ابزارهای روز (اکتبر ۲۰۲۶)\n- LangGraph (بهترین برای production stateful + human-in-the-loop + checkpointing).\n- CrewAI (سریع‌ترین برای تیم‌های نقش‌محور / MAP-style departments).\n- OmniRoute (multi-provider router با fallback خودکار، compression توکن، MCP server داخلی، صدها provider + free tiers).\n- MCP (Model Context Protocol) برای ابزارها و حافظه.\n- الگوهای self-evolving / self-sovereign agents (با نظارت انسان برای جلوگیری از runaway).\n- RAG با Obsidian vault + vector store ساده.\n- Hybrid: CrewAI برای پروتوتایپ سریع دپارتمان‌ها → LangGraph برای hardening production.\n\n### فاز ۰: تثبیت پایه (۲–۴ روز – همین الان)\n1. در Termux (یا Colab موقت) atheria_live را کاملاً پایدار کن: pulse_loop v1.1، auto-online watchdog، لاگ تمیز.\n2. env_boot.py را کامل کن (Colab/Termux/Liara).\n3. workspace/ را برای تست کد GitHub آماده کن.\n4. OmniRoute را لوکال نصب کن (یک endpoint برای همه مدل‌ها + fallback + compression).\n5. دستورات اولیه Telegram را تست کن: /start, /status, /prop.\n\nنتیجه: Jarvis پایه ۲۴/۷ با یک LLM قوی و fallback.\n\n### فاز ۱: Jarvis هوشمند + Router + حافظه (۱ هفته)\n- Multi-provider router (OmniRoute یا لایه نازک روی آن) داخل pipeline.\n- RAG ساده: Obsidian vault + embeddings (LlamaIndex یا ساده با SQLite + vector).\n- Memory بلندمدت + journal خودکار.\n- ابزارهای MCP اولیه (فایل، وب‌سرچ، GitHub، اجرا در workspace).\n- دستورات جدید: /research, /code, /plan, /upgrade.\n\nنتیجه: Jarvis که خودش تحقیق می‌کند، کد می‌نویسد (در workspace)، پیشنهاد می‌دهد و منتظر تأیید تو می‌ماند.\n\n### فاز ۲: ساختار درختی امپراطوری (MAP-style) + Multi-Agent (۱–۲ هفته)\n- دپارتمان‌ها به عنوان Crew (CrewAI) یا Graph nodes (LangGraph):\n  - Mayor / Orchestrator (تو + سیستم)\n  - Research\n  - Code / Engineering\n  - Ops / DevOps\n  - Content / Marketing\n  - Finance / Income\n  - Knowledge / RAG\n  - Voice / Interface\n- هر دپارتمان نقش + ابزار + حافظه مخصوص دارد.\n- Supervisor pattern: Orchestrator تسک را می‌شکند، به دپارتمان‌ها می‌دهد، نتیجه را جمع می‌کند و برای تأیید تو می‌فرستد.\n- Self-expansion کنترل‌شده: سیستم خودش پیشنهاد دپارتمان/ابزار/کد جدید می‌دهد → /approve.\n\nنتیجه: درخت امپراطوری زنده می‌شود و Jarvis خودش بخش زیادی از کارها را هماهنگ می‌کند.\n\n### فاز ۳: رشد خودکار + درآمد + استقرار ۲۴/۷ (۱–۲ هفته)\n- Pulse_loop پیشرفته: سلامت سیستم + پیشنهاد بهبود خودکار.\n- ماژول درآمد: تحقیق فرصت‌ها، تولید محتوا، اسکریپت‌های ساده (همه تحت تأیید).\n- استقرار روی Liara (یا مشابه) برای ۲۴/۷ واقعی.\n- Dashboard ساده (Tracktor-like): وضعیت دپارتمان‌ها، تسک‌ها، هزینه‌ها، پیشنهادها.\n- ابزارهای بیشتر MCP + اتصال GitHub برای pull کدهای مفید به workspace.\n\nنتیجه: سیستم خودش رشد می‌کند، پیشنهاد می‌دهد و تحت فرمان تو اجرا می‌کند.\n\n### فاز ۴: ابرهوش تحت نظارت + فیزیکال (بعد از پایداری)\n- Meta-reasoning / controller لایه بالاتر.\n- اتصال رباتیک / IoT (وقتی آماده شد).\n- Recursive improvement کنترل‌شده (فقط proposal + approve).\n\n### خلاقیت‌های سرعت‌دهنده بدون کاهش کیفیت\n- Hybrid CrewAI (سریع) + LangGraph (پایدار).\n- همه چیز proposal-driven است → تو همیشه فرمانده‌ای.\n- OmniRoute + compression → هزینه توکن پایین و resilience بالا.\n- شروع با ۳–۵ دپارتمان کلیدی، بقیه را سیستم خودش پیشنهاد می‌دهد.\n- هر ماژول در workspace تست می‌شود، سپس فقط با تأیید تو به core نزدیک می‌شود.\n- لاگ و journal کامل برای replay و یادگیری.\n\n### برنامه روزانه پیشنهادی (برای سرعت حداکثر)\n- روز ۱–۲: تثبیت + OmniRoute + pulse.\n- روز ۳–۵: Router + RAG + ابزارهای پایه.\n- روز ۶–۱۰: اولین Crew/دپارتمان‌ها + Supervisor.\n- روز ۱۱–۱۵: استقرار Liara + درآمد ماژول اول.\n- بعد از آن: سیستم خودش پیشنهادهای بعدی را می‌دهد و تو فقط approve می‌کنی.",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 119,
+      "dept": "code",
+      "title": "نقشه ای که مد نظرمه بزار برات می فرستم می‌خوام تو رو این جوری ارتقا بدم صبر کن مطالب الان می فرستم :\n## هدف تو (بدون کوچک کردنش)\n\nیک امپراتوری دیجیتال تحت فرمان تو: مغز مرکزی تصمیم می‌گیرد، چند تخصص کار می‌کنند، از چند هوش و ابزار و دانش استفاده می‌کند، خودش پیشنهاد رشد می‌دهد، تو تأیید می‌کنی، و سیستم روی زیرساخت پایدار جلو می‌رود — نه یک ربات چت روی گوشی.\n\nوب / تلگرام / Termux فقط درگاهاند؛ محصول خودِ امپراتوری است.\n\n---\n\n## محصول: Sauron Empire OS\n\n        تو (فرمانده)\n              │\n    ┌─────────▼─────────┐\n    │   COMANDO CORE    │  ارکستراتور + HITL + حافظه\n    │   (مغز امپراتوری) │\n    └─────────┬─────────┘\n              │\n    ┌─────────┼─────────┬────────────┐\n    ▼         ▼         ▼            ▼\n  ROUTER    MAP       TOOLS        GROWTH\n  چند مدل   دپارتمان‌ها  جستجو/کد/   proposal\n  +fallback  فروش/تحقیق  فایل/API    ارتقا با تأیید\n             ops/مالی…\n### قابلیت‌های نسخهٔ برتر\n\n| لایه | کار |\n|------|-----|\n| Comando | هدف بزرگ → خرد کردن → صف → وضعیت → گزارش |\n| MAP | دپارتمان‌ها: تحقیق، کد، عملیات، کسب‌وکار، محتوا، مالی (تحلیل)، امنیت |\n| Router | چند مدل (سریع/قوی/رایگان) با سوئیچ خودکار وقتی یکی قطع یا پر شد |\n| Tools | وب، GitHub خواندنی، workspace اجرا، بعداً MCP |\n| Memory | دانش پایدار + ژورنال تصمیم‌ها (بذر RAG) |\n| Growth | پیشنهاد ماژول/پچ؛ اعمال فقط با امضای تو |\n| Runtime | سرور ۲۴/۷ (اولویت: ابر پایدار، نه وابستگی به گوشی) |\n\nتلگرام یا اپ یا API بعداً به همان Core وصل می‌شوند؛ محصول را دور آن‌ها تعریف نمی‌کنیم.\n\n---\n\n## استاندارد اجرا (حرفه‌ای، نه محدود)\n\n1. Core یک‌بار مهندسی شود (ماژولار: core/, router/, departments/, tools/, memory/)  \n2. اسرار فقط Variables روی سرور  \n3. هیچ نوشتن مخربی بدون approve  \n4. کد آماده GitHub فقط از lab وارد دپارتمان می‌شود  \n5. یک deploy، یک حقیقت (ریپوی GitHub → ابر)\n\nTermux می‌تواند کلاینت اضطراری باشد؛ خانهٔ امپراتوری ابر است.\n\n---\n\n## نقشهٔ ساخت نسخهٔ برتر (بدون دور باطل گوشی)\n\n| مرحله | تحویل |\n|--------|--------|\n| 1. Core API | سرویس اصلی: POST /mission هدف می‌گیرد، plan + tasks برمی‌گرداند |\n| 2. Router | اتصال حداقل ۲–۳ مدل با fallback |\n| 3. MAP-7 | هفت دپارتمان به‌صورت worker منطقی روی صف |\n| 4. Tool pack | search، fetch، github read، workspace |\n| 5. HITL gate | /missions/{id}/approve برای اقدام حساس |\n| 6. Panel | یک UI فرماندهی (سبک Tracktor): صف، دپارتمان، لاگ |\n| 7. Grow loop | هر شب/دوره: پیشنهاد بهبود از ژورنال → صف تأیید تو |\n| 8. Scale | Liara/VPS + دامنه؛ درگاه تلگرام اختیاری روی همان API |\n\n---\n\n## نسبت به تبلیغات «۱۳۷ عامل / بهترین جهان»\n\n- ۱۳۷ عامل جدا = هزینه و هرج‌ومرج  \n- ۷ دپارتمان قوی + Router + حافظه + HITL همان قدرت MAP/Tracktor را می‌دهد، قابل‌ساخت و قابل‌کنترل  \n- «برتر» یعنی پایداری + چندمدلی + گسترش با نظارت، نه تعداد process\n\n---\n\n## تصمیم اجرایی (از این به بعد)\n\n| دیگر اولویت نیست | اولویت است |\n|------------------|------------|\n| پچ ریز Termux به‌عنوان کل پروژه | استقرار Core روی ابر از GitHub |\n| چت‌بات تنها کانال | API امپراتوری + پنل فرمان |\n| یک کلید Groq | Router چندمنبعی |\n| فایل‌های موازی Sauron جدا | یک monorepo Empire |\n\n---\n\n## قدم اول نسخهٔ برتر (همین منطق)\n\nساختار ریپو هدف:\n\natheria-empire/\n  core/          # ارکستراتور\n  router/        # چند مدل\n  departments/   # map نقش‌ها\n  tools/\n  memory/\n  api/           # FastAPI\n  panel/         # UI فرمان\n  deploy/        # Docker / Liara\nهستهٔ قدیمی atheria.py می‌تواند adapter تلگرام بماند؛ مغز جدید این پکیج است.\n\n---\n\nاگر بگویی «شروع Core API»، در پاسخ بعد همان اسکلت api + router + یک دپارتمان research را به‌صورت کد قابل‌deploy می‌نویسم — مسیر امپراتوری، نه تعمیر ربات گوشی.\n\nنقشه راه فشرده و عملی (۴–۸ هفته برای نسخه قابل‌استفاده Jarvis + رشد خودکار تحت نظارت تو)\n\nهدف: ساخت یک سیستم ابرهوش شخصی (Atheria Empire OS) که از الان به عنوان Jarvis شروع به کار کند، خودش بخش زیادی از کارها را انجام دهد، امپراطوری دیجیتال (درخت/ساختار دپارتمان‌ها) را سریع رشد دهد و همیشه تحت فرمان و نظارت تو (HITL) بماند. کیفیت و پایداری اولویت دارد، سرعت از طریق ماژولار بودن و استفاده از ابزارهای آماده ۲۰۲۶ تأمین می‌شود.",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 118,
+      "dept": "voice",
+      "title": "الان هوشت چقدره ؟",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 117,
+      "dept": "ops",
+      "title": "سلام گزارش وضعیت بده",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 116,
+      "dept": "voice",
+      "title": "سلام",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 115,
+      "dept": "code",
+      "title": "سلام نظرت در مورد این  چیه \nاگر بخواهی بدون خرج کردن حتی یک ریال و به صورت کاملاً رایگان، یک هسته هوشمند (Brain) بسازی که به اینترنت دسترسی داشته باشد و مثل یک امپراتوری بچرخد، باید از استراتژی \"استفاده از منابع رایگان ابری\" (Free Tier Exploitation) استفاده کنی.\n\nراحت‌ترین و هوشمندانه‌ترین روش برای تو که می‌خواهی \"کل اینترنت را بچرخانی\"، استفاده از Serverless Architecture یا Free Cloud Tiers است.\n\n### 🛠 نقشه راه \"امپراتوری رایگان\" (The Zero-Cost Empire)\n\nبرای اینکه Atheria از محدودیت ترموکس خارج شود و به اینترنت وصل شود، این سه رکن را باید بدون هزینه پیاده کنیم:\n\n#### ۱. مغز متفکر (The Brain) $\\leftarrow$ استفاده از Google Colab یا Kaggle\nبیا با واقعیت روبرو شویم: هیچ سرور رایگانی به تو پردازنده (CPU/GPU) قدرتمند برای اجرای هوش مصنوعی نمی‌دهد. اما گوگل، Google Colab را دارد.\n*   چگونه؟ تو می‌توانی کدهای اصلی Atheria را در یک Notebook گوگل اجرا کنی. گوگل به تو اینترنت پرسرعت و سخت‌افزار قدرتمند می‌دهد. \n*   نکته: کولب بعد از مدتی قطع می‌شود، اما ما از یک تکنیک برای \"زنده نگه داشتن\" آن استفاده می‌کنیم.\n\n#### ۲. رابط ارتباطی (The Bridge) $\\leftarrow$ استفاده از Telegram Bot API\nچون نمی‌خواهی درگیر ساخت اپلیکیشن پیچیده باشی، تلگرام بهترین \"رابط کاربری\" برای توست.\n*   چگونه؟ ما Atheria را به یک ربات تلگرام متصل می‌کنیم. \n*   نتیجه: تو از هر جای دنیا، با گوشی خودت به ربات پیام می‌دهی $\\rightarrow$ پیام به گوگل کولب (مغز) می‌رسد $\\rightarrow$ مغز در اینترنت جستجو می‌کند $\\rightarrow$ نتیجه را در تلگرام به تو برمی‌گرداند. این یعنی کنترل امپراتوری از داخل جیب!\n\n#### ۳. حافظه دائمی (The Memory) $\\leftarrow$ استفاده از Google Sheets یا Supabase\nدیتابیس sqlite در ترموکس با پاک شدن گوشی یا بسته شدن محیط، در خطر است.\n*   چگونه؟ از Supabase (نسخه رایگان) استفاده می‌کنیم که یک دیتابیس قدرتمند ابری است. یا حتی ساده‌تر، از Google Sheets به عنوان دیتابیس استفاده می‌کنیم تا همه چیز در اکانت گوگل تو ذخیره شود و هیچ‌وقت پاک نشود.\n\n---\n\n### 🚀 استراتژی اجرایی برای تو (Action Plan)\n\nاگر با این نقشه موافقی، من مراحل را به صورت \"گام‌به‌گام و آماده کپی-پیست\" برایت پیش می‌برم:\n\nگام اول: ساخت پل ارتباطی (Telegram Bridge)\nما باید یک ربات تلگرام بسازیم که نقش \"پورت ورودی\" Atheria را داشته باشد.\n\nگام دوم: انتقال منطق از ترموکس به پایتونِ ابری\nمن کدهای atheria.py تو را بازنویسی می‌کنم تا به جای خواندن فایل‌های محلی، دستورات را از تلگرام بگیرد و نتایج را به تلگرام بفرستد.\n\nگام سوم: اجرای در محیط آزاد\nتو این کد را در Google Colab اجرا می‌کنی. حالا Atheria تو دیگر در ترموکس زندانی نیست؛ او در ابرها (Clouds) زندگی می‌کند و به اینترنت دسترسی کامل دارد.\n\n---\n\nآیا آماده‌ای اولین دستور برای ساخت \"رابط تلگرامی\" (The Nerve System) را دریافت کنی؟\n(اگر بله، بگو تا کد ساخت ربات و اتصال آن به هسته اصلی را برایت آماده کنم).",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 114,
+      "dept": "code",
+      "title": "``\n   /upgrade+   (برای بارگذاری کد ارتقا)\n   /approve+   (برای تأیید تغییرات)\n   /apply+     (برای اعمال نهایی)\n   `",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 113,
+      "dept": "ops",
+      "title": "/upgrade",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 112,
+      "dept": "ops",
+      "title": "/upgrade",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 111,
+      "dept": "voice",
+      "title": "/approve",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 110,
+      "dept": "ops",
+      "title": "/upgrade",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 109,
+      "dept": "code",
+      "title": "ی کد بنویس خودت باهاش ارتقا بدی",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 108,
+      "dept": "ops",
+      "title": "خودتو ارتقا بده که بتونی به اینستا دسترسی داشته باشی",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 107,
+      "dept": "ops",
+      "title": "خودتو ارتقا بده که بتونی به اینستا دسترسی داشته باشی",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 106,
+      "dept": "voice",
+      "title": "Liara Cloud by Liarawants access to your GitHub account\nAuthorizing allows this app to\nVerify your GitHub identity (6666Hz01)\nKnow which resources you can access\nAct on your behalf What does this mean?\nResources on your account\nEmail addresses (read)View your email addresses\nLiara Cloud is not owned or operated by GitHub\nCreated 3 years ago\nMore than 1K GitHub users\n \nAuthorizing will redirect to\nhttps://console.liara",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 105,
+      "dept": "voice",
+      "title": "https://www.instagram.com/reel/Dcq7TXdon3W/?stkn=am82bGV1MWl6cWh0",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 104,
+      "dept": "voice",
+      "title": "https://www.instagram.com/reel/DdY_9x6qMLo/?stkn=MTc0dHNnMWdjeXVkNQ==",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 103,
+      "dept": "voice",
+      "title": "Liara Cloud by Liarawants access to your GitHub account\nAuthorizing allows this app to\nVerify your GitHub identity (6666Hz01)\nKnow which resources you can access\nAct on your behalf What does this mean?\nResources on your account\nEmail addresses (read)View your email addresses\nLiara Cloud is not owned or operated by GitHub\nCreated 3 years ago\nMore than 1K GitHub users\n \nAuthorizing will redirect to\nhttps://console.liara",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 102,
+      "dept": "voice",
+      "title": "https://www.instagram.com/p/DdeUpDniq4Q/?img_index=8&stkn=MTZscGplNm50bTRyeQ==",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 101,
+      "dept": "voice",
+      "title": "https://www.instagram.com/reel/Dcq7TXdon3W/?stkn=am82bGV1MWl6cWh0",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 100,
+      "dept": "voice",
+      "title": "https://www.instagram.com/p/Ddf-Bw0jM4E/?img_index=3&stkn=YWFhbHRvbGM0cGJp",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 99,
+      "dept": "voice",
+      "title": "https://www.instagram.com/reel/DdY_9x6qMLo/?stkn=MTc0dHNnMWdjeXVkNQ==",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 98,
+      "dept": "voice",
+      "title": "https://www.instagram.com/reel/DdPFyYIoTky/?stkn=M2kxYm1ybng3c2Zx",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 97,
+      "dept": "voice",
+      "title": "https://www.instagram.com/p/DdeUpDniq4Q/?img_index=8&stkn=MTZscGplNm50bTRyeQ==",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 96,
+      "dept": "voice",
+      "title": "https://www.instagram.com/reel/Ddvo9m8MR6Z/?stkn=MXR2eXRyemd2c3J1MQ==",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 95,
+      "dept": "voice",
+      "title": "https://www.instagram.com/p/Ddf-Bw0jM4E/?img_index=3&stkn=YWFhbHRvbGM0cGJp",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 94,
+      "dept": "voice",
+      "title": "https://www.instagram.com/reel/Ddw6UhGxP3l/?stkn=bml1eDg2c2k2ZjVr",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 93,
+      "dept": "voice",
+      "title": "https://www.instagram.com/reel/DdPFyYIoTky/?stkn=M2kxYm1ybng3c2Zx",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 92,
+      "dept": "voice",
+      "title": "https://www.instagram.com/reel/DdymLtwPzW0/?stkn=YWJ0M3IzNmJtb3k4",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 91,
+      "dept": "voice",
+      "title": "https://www.instagram.com/reel/Ddvo9m8MR6Z/?stkn=MXR2eXRyemd2c3J1MQ==",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 90,
+      "dept": "voice",
+      "title": "https://www.instagram.com/reel/DcL1Z70qu4F/?stkn=MWd4YjF1amUwM2g2ag==",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 89,
+      "dept": "voice",
+      "title": "https://www.instagram.com/reel/Ddw6UhGxP3l/?stkn=bml1eDg2c2k2ZjVr",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 88,
+      "dept": "voice",
+      "title": "https://www.instagram.com/reel/Dc6rCI8tHiY/?stkn=MTh6d2lqdzYwNDcwYQ==",
+      "status": "completed",
+      "requires_approval": 0
+    },
+    {
+      "id": 87,
+      "dept": "voice",
+      "title": "https://www.instagram.com/reel/DdymLtwPzW0/?stkn=YWJ0M3IzNmJtb3k4",
+      "status": "completed",
+      "requires_approval": 0
+    }
+  ],
+  "knowledge": 132,
+  "health": "ok",
   "council": {
-    "ts": 1795911431.1182654,
+    "ts": 1795914628.982547,
     "n_files": 44,
     "council_size": 3,
     "workers": 3,
@@ -28,9 +446,9 @@
         "file": "task_128_voice.md",
         "total": 20.2,
         "votes": {
-          "external": 20.79,
+          "selfref": -10.99,
           "action": 10.395,
-          "selfref": -10.99
+          "external": 20.79
         }
       },
       {
@@ -47,8 +465,8 @@
         "total": 14.95,
         "votes": {
           "external": 17.92,
-          "selfref": -19.46,
-          "action": 16.485
+          "action": 16.485,
+          "selfref": -19.46
         }
       },
       {
@@ -64,9 +482,9 @@
         "file": "task_129_voice.md",
         "total": 13.26,
         "votes": {
+          "external": 20.79,
           "action": 10.395,
-          "selfref": -17.92,
-          "external": 20.79
+          "selfref": -17.92
         }
       },
       {
@@ -82,17 +500,17 @@
         "file": "task_12_gen.md",
         "total": 10.39,
         "votes": {
-          "action": 10.395,
+          "external": 6.93,
           "selfref": -6.93,
-          "external": 6.93
+          "action": 10.395
         }
       },
       {
         "file": "task_114_code.md",
         "total": 10.39,
         "votes": {
-          "selfref": -6.93,
           "external": 6.93,
+          "selfref": -6.93,
           "action": 10.395
         }
       },
@@ -100,9 +518,9 @@
         "file": "task_37_gen.md",
         "total": 9.8,
         "votes": {
+          "external": 20.79,
           "selfref": -10.99,
-          "action": 0.0,
-          "external": 20.79
+          "action": 0.0
         }
       },
       {
@@ -118,18 +536,18 @@
         "file": "task_6_gen.md",
         "total": 7.53,
         "votes": {
+          "selfref": -13.86,
           "external": 10.99,
-          "action": 10.395,
-          "selfref": -13.86
+          "action": 10.395
         }
       },
       {
         "file": "task_60_ops.md",
         "total": 7.53,
         "votes": {
+          "external": 10.99,
           "selfref": -13.86,
-          "action": 10.395,
-          "external": 10.99
+          "action": 10.395
         }
       },
       {
@@ -145,9 +563,9 @@
         "file": "task_76_voice.md",
         "total": 6.33,
         "votes": {
-          "selfref": -10.99,
+          "external": 6.93,
           "action": 10.395,
-          "external": 6.93
+          "selfref": -10.99
         }
       },
       {
@@ -164,26 +582,26 @@
         "total": 5.1,
         "votes": {
           "external": 16.09,
-          "action": 0.0,
-          "selfref": -10.99
+          "selfref": -10.99,
+          "action": 0.0
         }
       },
       {
         "file": "task_2_gen.md",
         "total": 5.1,
         "votes": {
+          "external": 16.09,
           "selfref": -10.99,
-          "action": 0.0,
-          "external": 16.09
+          "action": 0.0
         }
       },
       {
         "file": "task_130_voice.md",
         "total": 4.06,
         "votes": {
-          "selfref": -13.86,
           "external": 17.92,
-          "action": 0.0
+          "action": 0.0,
+          "selfref": -13.86
         }
       },
       {
@@ -199,9 +617,9 @@
         "file": "task_22_gen.md",
         "total": 3.46,
         "votes": {
-          "selfref": -6.93,
           "external": 0.0,
-          "action": 10.395
+          "action": 10.395,
+          "selfref": -6.93
         }
       },
       {
@@ -209,16 +627,16 @@
         "total": 3.46,
         "votes": {
           "external": 0.0,
-          "selfref": -6.93,
-          "action": 10.395
+          "action": 10.395,
+          "selfref": -6.93
         }
       },
       {
         "file": "mission_REVERSE_ENG_001_1795903522.md",
         "total": 3.46,
         "votes": {
-          "external": 10.99,
           "selfref": -17.92,
+          "external": 10.99,
           "action": 10.395
         }
       },
@@ -253,17 +671,17 @@
         "file": "task_8_gen.md",
         "total": 0.0,
         "votes": {
-          "external": 10.99,
+          "selfref": -10.99,
           "action": 0.0,
-          "selfref": -10.99
+          "external": 10.99
         }
       },
       {
         "file": "task_77_voice.md",
         "total": 0.0,
         "votes": {
-          "external": 6.93,
           "selfref": -6.93,
+          "external": 6.93,
           "action": 0.0
         }
       },
@@ -271,26 +689,26 @@
         "file": "task_51_mayor.md",
         "total": 0.0,
         "votes": {
-          "external": 6.93,
           "action": 0.0,
-          "selfref": -6.93
+          "selfref": -6.93,
+          "external": 6.93
         }
       },
       {
         "file": "task_3_gen.md",
         "total": 0.0,
         "votes": {
-          "external": 17.92,
+          "selfref": -17.92,
           "action": 0.0,
-          "selfref": -17.92
+          "external": 17.92
         }
       },
       {
         "file": "task_30_gen.md",
         "total": 0.0,
         "votes": {
-          "action": 0.0,
           "external": 6.93,
+          "action": 0.0,
           "selfref": -6.93
         }
       },
@@ -298,17 +716,17 @@
         "file": "task_127_voice.md",
         "total": 0.0,
         "votes": {
+          "selfref": -10.99,
           "external": 10.99,
-          "action": 0.0,
-          "selfref": -10.99
+          "action": 0.0
         }
       },
       {
         "file": "task_122_code.md",
         "total": 0.0,
         "votes": {
-          "external": 10.99,
           "action": 0.0,
+          "external": 10.99,
           "selfref": -10.99
         }
       },
@@ -317,25 +735,25 @@
         "total": -3.46,
         "votes": {
           "external": 0.0,
-          "selfref": -13.86,
-          "action": 10.395
+          "action": 10.395,
+          "selfref": -13.86
         }
       },
       {
         "file": "task_117_ops.md",
         "total": -4.06,
         "votes": {
-          "selfref": -10.99,
+          "external": 6.93,
           "action": 0.0,
-          "external": 6.93
+          "selfref": -10.99
         }
       },
       {
         "file": "task_4_gen.md",
         "total": -5.1,
         "votes": {
-          "external": 10.99,
           "selfref": -16.09,
+          "external": 10.99,
           "action": 0.0
         }
       },
@@ -343,17 +761,17 @@
         "file": "task_11_gen.md",
         "total": -6.93,
         "votes": {
-          "action": 0.0,
           "selfref": -6.93,
-          "external": 0.0
+          "external": 0.0,
+          "action": 0.0
         }
       },
       {
         "file": "task_121_ops.md",
         "total": -9.16,
         "votes": {
-          "selfref": -16.09,
           "external": 6.93,
+          "selfref": -16.09,
           "action": 0.0
         }
       },
@@ -361,8 +779,8 @@
         "file": "task_71_mayor.md",
         "total": -10.99,
         "votes": {
-          "selfref": -10.99,
           "external": 0.0,
+          "selfref": -10.99,
           "action": 0.0
         }
       },
@@ -379,18 +797,18 @@
         "file": "task_14_gen.md",
         "total": -10.99,
         "votes": {
-          "selfref": -10.99,
+          "external": 0.0,
           "action": 0.0,
-          "external": 0.0
+          "selfref": -10.99
         }
       },
       {
         "file": "task_125_voice.md",
         "total": -10.99,
         "votes": {
-          "external": 0.0,
           "action": 0.0,
-          "selfref": -10.99
+          "selfref": -10.99,
+          "external": 0.0
         }
       },
       {
@@ -406,9 +824,9 @@
         "file": "task_109_code.md",
         "total": -10.99,
         "votes": {
+          "external": 0.0,
           "selfref": -10.99,
-          "action": 0.0,
-          "external": 0.0
+          "action": 0.0
         }
       }
     ],
@@ -419,433 +837,11 @@
     ],
     "external_facing": 26
   },
-  "tasks": [
-    {
-      "id": 146,
-      "dept": "voice",
-      "goal": "/approve",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 145,
-      "dept": "voice",
-      "goal": "/approve",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 144,
-      "dept": "voice",
-      "goal": "/approve",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 143,
-      "dept": "voice",
-      "goal": "/approve",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 142,
-      "dept": "voice",
-      "goal": "/approve",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 141,
-      "dept": "voice",
-      "goal": "/approve",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 140,
-      "dept": "voice",
-      "goal": "/approve",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 139,
-      "dept": "voice",
-      "goal": "/approve",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 138,
-      "dept": "voice",
-      "goal": "/approve",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 137,
-      "dept": "voice",
-      "goal": "/approve",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 136,
-      "dept": "voice",
-      "goal": "/approve",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 135,
-      "dept": "voice",
-      "goal": "/approve",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 134,
-      "dept": "voice",
-      "goal": "/eye\n/council هدف: معماری کهکشان چندلایه امپراتوری",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 133,
-      "dept": "voice",
-      "goal": "/council هدف: اولین محصول منحصربه‌فرد امپراتوری برای بازار فناوری",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 132,
-      "dept": "research",
-      "goal": "ی تجزیه و تحلیل کوتاه از مطالبی که تا الان کار کردیم و شناختی که از من داری بهم بده",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 131,
-      "dept": "ops",
-      "goal": "فعلا روی افزایش قدرت عملکرد و دانشت با توجه به اهدافی که داریم تمرکز کن و کار کن و خودتو برای ارتقا در یک سطح فوق حرفه ای آماده کن منابع مورد نیاز دانلود کن و بستر برای اجرای بروزرسانی و تغییرات و اصلاحات آماده کن",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 130,
-      "dept": "voice",
-      "goal": "کارهایی که در حال حاضر می تونی انجام بده بقیه هم بزار بعدا براش ی فکری می کنم",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 129,
-      "dept": "voice",
-      "goal": "کارهای لازم انجام بده خودکار بصورت رایگان در سریعترین زمان شبکه دیجیتال بسازی",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 128,
-      "dept": "voice",
-      "goal": "چقدر دیگه نیاز تا به ابر هوش و ساخت امپراطوری برسی ؟",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 127,
-      "dept": "voice",
-      "goal": "تمام اینا رو یاد بگیر",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 126,
-      "dept": "code",
-      "goal": "از منابع معتبر و بروز دانش‌های مورد نیاز برای ساخت امپراطوری پردازش و تحلیل و بررسی کن ببین کدوما با اهداف ما جور در میاد بهترینها انتخاب کن طبق همچنان ارتقا بدمت تا مدل هوش و پردازش عملکردت بالاتر بره",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 125,
-      "dept": "voice",
-      "goal": "در حال حاضر به اینترنت چقدر دسترسی داری تو گوگل می تونی سرچ کنی؟",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 124,
-      "dept": "voice",
-      "goal": "چرا؟",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 123,
-      "dept": "code",
-      "goal": "کلا ی کد بنویس تو termux بزنم خودت به اینا وصلشی دسترسی باز داشته باشی اینکارا انجام بدی",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 122,
-      "dept": "code",
-      "goal": "الان ی کد بنویس دسترسی تو رو به termux بدم و خودتو طبق تایید و نظارت من با این پلنی که فرستادم ارتقا بدی و امپراطوری بسازی",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 121,
-      "dept": "ops",
-      "goal": "این نقشه دقیقاً روی هسته فعلی atheria.py سوار می‌شود، از همه ایده‌های قبلی (Instagram + تاریخچه) استفاده می‌کند و از بهترین ابزارهای روز ۲۰۲۶ بهره می‌برد تا در کوتاه‌ترین زمان ممکن به یک سیستم ابرهوش تحت فرمان تو برسی.\n\nاگر موافقی، همین الان از فاز ۰ شروع می‌کنیم. بگو وضعیت فعلی Termux/atheria_live چطور است (خروجی ls و tail log) تا قدم بعدی دقیق را بگویم.",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 120,
-      "dept": "code",
-      "goal": "### اصول طلایی (از تاریخچه پروژه + ایده‌های روز)\n- هسته atheria.py کاملاً immutable می‌ماند. هر تغییری فقط از مسیر /upgrade → /approve → /apply و در workspace/.\n- Single-process + SQLite + pulse_loop حفظ می‌شود (پایداری > سرعت کور).\n- رشد خودکار فقط از طریق proposalها و تأیید تو.\n- استفاده حداکثری از ابزارهای آماده ۲۰۲۶ تا چرخ را دوباره نسازیم.\n- درآمدزایی و خودگستری از روز اول در نقشه گنجانده شده (self-sovereign agent pattern با HITL).\n\n### منابع و ابزارهای روز (اکتبر ۲۰۲۶)\n- LangGraph (بهترین برای production stateful + human-in-the-loop + checkpointing).\n- CrewAI (سریع‌ترین برای تیم‌های نقش‌محور / MAP-style departments).\n- OmniRoute (multi-provider router با fallback خودکار، compression توکن، MCP server داخلی، صدها provider + free tiers).\n- MCP (Model Context Protocol) برای ابزارها و حافظه.\n- الگوهای self-evolving / self-sovereign agents (با نظارت انسان برای جلوگیری از runaway).\n- RAG با Obsidian vault + vector store ساده.\n- Hybrid: CrewAI برای پروتوتایپ سریع دپارتمان‌ها → LangGraph برای hardening production.\n\n### فاز ۰: تثبیت پایه (۲–۴ روز – همین الان)\n1. در Termux (یا Colab موقت) atheria_live را کاملاً پایدار کن: pulse_loop v1.1، auto-online watchdog، لاگ تمیز.\n2. env_boot.py را کامل کن (Colab/Termux/Liara).\n3. workspace/ را برای تست کد GitHub آماده کن.\n4. OmniRoute را لوکال نصب کن (یک endpoint برای همه مدل‌ها + fallback + compression).\n5. دستورات اولیه Telegram را تست کن: /start, /status, /prop.\n\nنتیجه: Jarvis پایه ۲۴/۷ با یک LLM قوی و fallback.\n\n### فاز ۱: Jarvis هوشمند + Router + حافظه (۱ هفته)\n- Multi-provider router (OmniRoute یا لایه نازک روی آن) داخل pipeline.\n- RAG ساده: Obsidian vault + embeddings (LlamaIndex یا ساده با SQLite + vector).\n- Memory بلندمدت + journal خودکار.\n- ابزارهای MCP اولیه (فایل، وب‌سرچ، GitHub، اجرا در workspace).\n- دستورات جدید: /research, /code, /plan, /upgrade.\n\nنتیجه: Jarvis که خودش تحقیق می‌کند، کد می‌نویسد (در workspace)، پیشنهاد می‌دهد و منتظر تأیید تو می‌ماند.\n\n### فاز ۲: ساختار درختی امپراطوری (MAP-style) + Multi-Agent (۱–۲ هفته)\n- دپارتمان‌ها به عنوان Crew (CrewAI) یا Graph nodes (LangGraph):\n  - Mayor / Orchestrator (تو + سیستم)\n  - Research\n  - Code / Engineering\n  - Ops / DevOps\n  - Content / Marketing\n  - Finance / Income\n  - Knowledge / RAG\n  - Voice / Interface\n- هر دپارتمان نقش + ابزار + حافظه مخصوص دارد.\n- Supervisor pattern: Orchestrator تسک را می‌شکند، به دپارتمان‌ها می‌دهد، نتیجه را جمع می‌کند و برای تأیید تو می‌فرستد.\n- Self-expansion کنترل‌شده: سیستم خودش پیشنهاد دپارتمان/ابزار/کد جدید می‌دهد → /approve.\n\nنتیجه: درخت امپراطوری زنده می‌شود و Jarvis خودش بخش زیادی از کارها را هماهنگ می‌کند.\n\n### فاز ۳: رشد خودکار + درآمد + استقرار ۲۴/۷ (۱–۲ هفته)\n- Pulse_loop پیشرفته: سلامت سیستم + پیشنهاد بهبود خودکار.\n- ماژول درآمد: تحقیق فرصت‌ها، تولید محتوا، اسکریپت‌های ساده (همه تحت تأیید).\n- استقرار روی Liara (یا مشابه) برای ۲۴/۷ واقعی.\n- Dashboard ساده (Tracktor-like): وضعیت دپارتمان‌ها، تسک‌ها، هزینه‌ها، پیشنهادها.\n- ابزارهای بیشتر MCP + اتصال GitHub برای pull کدهای مفید به workspace.\n\nنتیجه: سیستم خودش رشد می‌کند، پیشنهاد می‌دهد و تحت فرمان تو اجرا می‌کند.\n\n### فاز ۴: ابرهوش تحت نظارت + فیزیکال (بعد از پایداری)\n- Meta-reasoning / controller لایه بالاتر.\n- اتصال رباتیک / IoT (وقتی آماده شد).\n- Recursive improvement کنترل‌شده (فقط proposal + approve).\n\n### خلاقیت‌های سرعت‌دهنده بدون کاهش کیفیت\n- Hybrid CrewAI (سریع) + LangGraph (پایدار).\n- همه چیز proposal-driven است → تو همیشه فرمانده‌ای.\n- OmniRoute + compression → هزینه توکن پایین و resilience بالا.\n- شروع با ۳–۵ دپارتمان کلیدی، بقیه را سیستم خودش پیشنهاد می‌دهد.\n- هر ماژول در workspace تست می‌شود، سپس فقط با تأیید تو به core نزدیک می‌شود.\n- لاگ و journal کامل برای replay و یادگیری.\n\n### برنامه روزانه پیشنهادی (برای سرعت حداکثر)\n- روز ۱–۲: تثبیت + OmniRoute + pulse.\n- روز ۳–۵: Router + RAG + ابزارهای پایه.\n- روز ۶–۱۰: اولین Crew/دپارتمان‌ها + Supervisor.\n- روز ۱۱–۱۵: استقرار Liara + درآمد ماژول اول.\n- بعد از آن: سیستم خودش پیشنهادهای بعدی را می‌دهد و تو فقط approve می‌کنی.",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 119,
-      "dept": "code",
-      "goal": "نقشه ای که مد نظرمه بزار برات می فرستم می‌خوام تو رو این جوری ارتقا بدم صبر کن مطالب الان می فرستم :\n## هدف تو (بدون کوچک کردنش)\n\nیک امپراتوری دیجیتال تحت فرمان تو: مغز مرکزی تصمیم می‌گیرد، چند تخصص کار می‌کنند، از چند هوش و ابزار و دانش استفاده می‌کند، خودش پیشنهاد رشد می‌دهد، تو تأیید می‌کنی، و سیستم روی زیرساخت پایدار جلو می‌رود — نه یک ربات چت روی گوشی.\n\nوب / تلگرام / Termux فقط درگاهاند؛ محصول خودِ امپراتوری است.\n\n---\n\n## محصول: Sauron Empire OS\n\n        تو (فرمانده)\n              │\n    ┌─────────▼─────────┐\n    │   COMANDO CORE    │  ارکستراتور + HITL + حافظه\n    │   (مغز امپراتوری) │\n    └─────────┬─────────┘\n              │\n    ┌─────────┼─────────┬────────────┐\n    ▼         ▼         ▼            ▼\n  ROUTER    MAP       TOOLS        GROWTH\n  چند مدل   دپارتمان‌ها  جستجو/کد/   proposal\n  +fallback  فروش/تحقیق  فایل/API    ارتقا با تأیید\n             ops/مالی…\n### قابلیت‌های نسخهٔ برتر\n\n| لایه | کار |\n|------|-----|\n| Comando | هدف بزرگ → خرد کردن → صف → وضعیت → گزارش |\n| MAP | دپارتمان‌ها: تحقیق، کد، عملیات، کسب‌وکار، محتوا، مالی (تحلیل)، امنیت |\n| Router | چند مدل (سریع/قوی/رایگان) با سوئیچ خودکار وقتی یکی قطع یا پر شد |\n| Tools | وب، GitHub خواندنی، workspace اجرا، بعداً MCP |\n| Memory | دانش پایدار + ژورنال تصمیم‌ها (بذر RAG) |\n| Growth | پیشنهاد ماژول/پچ؛ اعمال فقط با امضای تو |\n| Runtime | سرور ۲۴/۷ (اولویت: ابر پایدار، نه وابستگی به گوشی) |\n\nتلگرام یا اپ یا API بعداً به همان Core وصل می‌شوند؛ محصول را دور آن‌ها تعریف نمی‌کنیم.\n\n---\n\n## استاندارد اجرا (حرفه‌ای، نه محدود)\n\n1. Core یک‌بار مهندسی شود (ماژولار: core/, router/, departments/, tools/, memory/)  \n2. اسرار فقط Variables روی سرور  \n3. هیچ نوشتن مخربی بدون approve  \n4. کد آماده GitHub فقط از lab وارد دپارتمان می‌شود  \n5. یک deploy، یک حقیقت (ریپوی GitHub → ابر)\n\nTermux می‌تواند کلاینت اضطراری باشد؛ خانهٔ امپراتوری ابر است.\n\n---\n\n## نقشهٔ ساخت نسخهٔ برتر (بدون دور باطل گوشی)\n\n| مرحله | تحویل |\n|--------|--------|\n| 1. Core API | سرویس اصلی: POST /mission هدف می‌گیرد، plan + tasks برمی‌گرداند |\n| 2. Router | اتصال حداقل ۲–۳ مدل با fallback |\n| 3. MAP-7 | هفت دپارتمان به‌صورت worker منطقی روی صف |\n| 4. Tool pack | search، fetch، github read، workspace |\n| 5. HITL gate | /missions/{id}/approve برای اقدام حساس |\n| 6. Panel | یک UI فرماندهی (سبک Tracktor): صف، دپارتمان، لاگ |\n| 7. Grow loop | هر شب/دوره: پیشنهاد بهبود از ژورنال → صف تأیید تو |\n| 8. Scale | Liara/VPS + دامنه؛ درگاه تلگرام اختیاری روی همان API |\n\n---\n\n## نسبت به تبلیغات «۱۳۷ عامل / بهترین جهان»\n\n- ۱۳۷ عامل جدا = هزینه و هرج‌ومرج  \n- ۷ دپارتمان قوی + Router + حافظه + HITL همان قدرت MAP/Tracktor را می‌دهد، قابل‌ساخت و قابل‌کنترل  \n- «برتر» یعنی پایداری + چندمدلی + گسترش با نظارت، نه تعداد process\n\n---\n\n## تصمیم اجرایی (از این به بعد)\n\n| دیگر اولویت نیست | اولویت است |\n|------------------|------------|\n| پچ ریز Termux به‌عنوان کل پروژه | استقرار Core روی ابر از GitHub |\n| چت‌بات تنها کانال | API امپراتوری + پنل فرمان |\n| یک کلید Groq | Router چندمنبعی |\n| فایل‌های موازی Sauron جدا | یک monorepo Empire |\n\n---\n\n## قدم اول نسخهٔ برتر (همین منطق)\n\nساختار ریپو هدف:\n\natheria-empire/\n  core/          # ارکستراتور\n  router/        # چند مدل\n  departments/   # map نقش‌ها\n  tools/\n  memory/\n  api/           # FastAPI\n  panel/         # UI فرمان\n  deploy/        # Docker / Liara\nهستهٔ قدیمی atheria.py می‌تواند adapter تلگرام بماند؛ مغز جدید این پکیج است.\n\n---\n\nاگر بگویی «شروع Core API»، در پاسخ بعد همان اسکلت api + router + یک دپارتمان research را به‌صورت کد قابل‌deploy می‌نویسم — مسیر امپراتوری، نه تعمیر ربات گوشی.\n\nنقشه راه فشرده و عملی (۴–۸ هفته برای نسخه قابل‌استفاده Jarvis + رشد خودکار تحت نظارت تو)\n\nهدف: ساخت یک سیستم ابرهوش شخصی (Atheria Empire OS) که از الان به عنوان Jarvis شروع به کار کند، خودش بخش زیادی از کارها را انجام دهد، امپراطوری دیجیتال (درخت/ساختار دپارتمان‌ها) را سریع رشد دهد و همیشه تحت فرمان و نظارت تو (HITL) بماند. کیفیت و پایداری اولویت دارد، سرعت از طریق ماژولار بودن و استفاده از ابزارهای آماده ۲۰۲۶ تأمین می‌شود.",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 118,
-      "dept": "voice",
-      "goal": "الان هوشت چقدره ؟",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 117,
-      "dept": "ops",
-      "goal": "سلام گزارش وضعیت بده",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 116,
-      "dept": "voice",
-      "goal": "سلام",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 115,
-      "dept": "code",
-      "goal": "سلام نظرت در مورد این  چیه \nاگر بخواهی بدون خرج کردن حتی یک ریال و به صورت کاملاً رایگان، یک هسته هوشمند (Brain) بسازی که به اینترنت دسترسی داشته باشد و مثل یک امپراتوری بچرخد، باید از استراتژی \"استفاده از منابع رایگان ابری\" (Free Tier Exploitation) استفاده کنی.\n\nراحت‌ترین و هوشمندانه‌ترین روش برای تو که می‌خواهی \"کل اینترنت را بچرخانی\"، استفاده از Serverless Architecture یا Free Cloud Tiers است.\n\n### 🛠 نقشه راه \"امپراتوری رایگان\" (The Zero-Cost Empire)\n\nبرای اینکه Atheria از محدودیت ترموکس خارج شود و به اینترنت وصل شود، این سه رکن را باید بدون هزینه پیاده کنیم:\n\n#### ۱. مغز متفکر (The Brain) $\\leftarrow$ استفاده از Google Colab یا Kaggle\nبیا با واقعیت روبرو شویم: هیچ سرور رایگانی به تو پردازنده (CPU/GPU) قدرتمند برای اجرای هوش مصنوعی نمی‌دهد. اما گوگل، Google Colab را دارد.\n*   چگونه؟ تو می‌توانی کدهای اصلی Atheria را در یک Notebook گوگل اجرا کنی. گوگل به تو اینترنت پرسرعت و سخت‌افزار قدرتمند می‌دهد. \n*   نکته: کولب بعد از مدتی قطع می‌شود، اما ما از یک تکنیک برای \"زنده نگه داشتن\" آن استفاده می‌کنیم.\n\n#### ۲. رابط ارتباطی (The Bridge) $\\leftarrow$ استفاده از Telegram Bot API\nچون نمی‌خواهی درگیر ساخت اپلیکیشن پیچیده باشی، تلگرام بهترین \"رابط کاربری\" برای توست.\n*   چگونه؟ ما Atheria را به یک ربات تلگرام متصل می‌کنیم. \n*   نتیجه: تو از هر جای دنیا، با گوشی خودت به ربات پیام می‌دهی $\\rightarrow$ پیام به گوگل کولب (مغز) می‌رسد $\\rightarrow$ مغز در اینترنت جستجو می‌کند $\\rightarrow$ نتیجه را در تلگرام به تو برمی‌گرداند. این یعنی کنترل امپراتوری از داخل جیب!\n\n#### ۳. حافظه دائمی (The Memory) $\\leftarrow$ استفاده از Google Sheets یا Supabase\nدیتابیس sqlite در ترموکس با پاک شدن گوشی یا بسته شدن محیط، در خطر است.\n*   چگونه؟ از Supabase (نسخه رایگان) استفاده می‌کنیم که یک دیتابیس قدرتمند ابری است. یا حتی ساده‌تر، از Google Sheets به عنوان دیتابیس استفاده می‌کنیم تا همه چیز در اکانت گوگل تو ذخیره شود و هیچ‌وقت پاک نشود.\n\n---\n\n### 🚀 استراتژی اجرایی برای تو (Action Plan)\n\nاگر با این نقشه موافقی، من مراحل را به صورت \"گام‌به‌گام و آماده کپی-پیست\" برایت پیش می‌برم:\n\nگام اول: ساخت پل ارتباطی (Telegram Bridge)\nما باید یک ربات تلگرام بسازیم که نقش \"پورت ورودی\" Atheria را داشته باشد.\n\nگام دوم: انتقال منطق از ترموکس به پایتونِ ابری\nمن کدهای atheria.py تو را بازنویسی می‌کنم تا به جای خواندن فایل‌های محلی، دستورات را از تلگرام بگیرد و نتایج را به تلگرام بفرستد.\n\nگام سوم: اجرای در محیط آزاد\nتو این کد را در Google Colab اجرا می‌کنی. حالا Atheria تو دیگر در ترموکس زندانی نیست؛ او در ابرها (Clouds) زندگی می‌کند و به اینترنت دسترسی کامل دارد.\n\n---\n\nآیا آماده‌ای اولین دستور برای ساخت \"رابط تلگرامی\" (The Nerve System) را دریافت کنی؟\n(اگر بله، بگو تا کد ساخت ربات و اتصال آن به هسته اصلی را برایت آماده کنم).",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 114,
-      "dept": "code",
-      "goal": "``\n   /upgrade+   (برای بارگذاری کد ارتقا)\n   /approve+   (برای تأیید تغییرات)\n   /apply+     (برای اعمال نهایی)\n   `",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 113,
-      "dept": "ops",
-      "goal": "/upgrade",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 112,
-      "dept": "ops",
-      "goal": "/upgrade",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 111,
-      "dept": "voice",
-      "goal": "/approve",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 110,
-      "dept": "ops",
-      "goal": "/upgrade",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 109,
-      "dept": "code",
-      "goal": "ی کد بنویس خودت باهاش ارتقا بدی",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 108,
-      "dept": "ops",
-      "goal": "خودتو ارتقا بده که بتونی به اینستا دسترسی داشته باشی",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 107,
-      "dept": "ops",
-      "goal": "خودتو ارتقا بده که بتونی به اینستا دسترسی داشته باشی",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 106,
-      "dept": "voice",
-      "goal": "Liara Cloud by Liarawants access to your GitHub account\nAuthorizing allows this app to\nVerify your GitHub identity (6666Hz01)\nKnow which resources you can access\nAct on your behalf What does this mean?\nResources on your account\nEmail addresses (read)View your email addresses\nLiara Cloud is not owned or operated by GitHub\nCreated 3 years ago\nMore than 1K GitHub users\n \nAuthorizing will redirect to\nhttps://console.liara",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 105,
-      "dept": "voice",
-      "goal": "https://www.instagram.com/reel/Dcq7TXdon3W/?stkn=am82bGV1MWl6cWh0",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 104,
-      "dept": "voice",
-      "goal": "https://www.instagram.com/reel/DdY_9x6qMLo/?stkn=MTc0dHNnMWdjeXVkNQ==",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 103,
-      "dept": "voice",
-      "goal": "Liara Cloud by Liarawants access to your GitHub account\nAuthorizing allows this app to\nVerify your GitHub identity (6666Hz01)\nKnow which resources you can access\nAct on your behalf What does this mean?\nResources on your account\nEmail addresses (read)View your email addresses\nLiara Cloud is not owned or operated by GitHub\nCreated 3 years ago\nMore than 1K GitHub users\n \nAuthorizing will redirect to\nhttps://console.liara",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 102,
-      "dept": "voice",
-      "goal": "https://www.instagram.com/p/DdeUpDniq4Q/?img_index=8&stkn=MTZscGplNm50bTRyeQ==",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 101,
-      "dept": "voice",
-      "goal": "https://www.instagram.com/reel/Dcq7TXdon3W/?stkn=am82bGV1MWl6cWh0",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 100,
-      "dept": "voice",
-      "goal": "https://www.instagram.com/p/Ddf-Bw0jM4E/?img_index=3&stkn=YWFhbHRvbGM0cGJp",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 99,
-      "dept": "voice",
-      "goal": "https://www.instagram.com/reel/DdY_9x6qMLo/?stkn=MTc0dHNnMWdjeXVkNQ==",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 98,
-      "dept": "voice",
-      "goal": "https://www.instagram.com/reel/DdPFyYIoTky/?stkn=M2kxYm1ybng3c2Zx",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 97,
-      "dept": "voice",
-      "goal": "https://www.instagram.com/p/DdeUpDniq4Q/?img_index=8&stkn=MTZscGplNm50bTRyeQ==",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 96,
-      "dept": "voice",
-      "goal": "https://www.instagram.com/reel/Ddvo9m8MR6Z/?stkn=MXR2eXRyemd2c3J1MQ==",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 95,
-      "dept": "voice",
-      "goal": "https://www.instagram.com/p/Ddf-Bw0jM4E/?img_index=3&stkn=YWFhbHRvbGM0cGJp",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 94,
-      "dept": "voice",
-      "goal": "https://www.instagram.com/reel/Ddw6UhGxP3l/?stkn=bml1eDg2c2k2ZjVr",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 93,
-      "dept": "voice",
-      "goal": "https://www.instagram.com/reel/DdPFyYIoTky/?stkn=M2kxYm1ybng3c2Zx",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 92,
-      "dept": "voice",
-      "goal": "https://www.instagram.com/reel/DdymLtwPzW0/?stkn=YWJ0M3IzNmJtb3k4",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 91,
-      "dept": "voice",
-      "goal": "https://www.instagram.com/reel/Ddvo9m8MR6Z/?stkn=MXR2eXRyemd2c3J1MQ==",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 90,
-      "dept": "voice",
-      "goal": "https://www.instagram.com/reel/DcL1Z70qu4F/?stkn=MWd4YjF1amUwM2g2ag==",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 89,
-      "dept": "voice",
-      "goal": "https://www.instagram.com/reel/Ddw6UhGxP3l/?stkn=bml1eDg2c2k2ZjVr",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 88,
-      "dept": "voice",
-      "goal": "https://www.instagram.com/reel/Dc6rCI8tHiY/?stkn=MTh6d2lqdzYwNDcwYQ==",
-      "status": "completed",
-      "requires_approval": 0
-    },
-    {
-      "id": 87,
-      "dept": "voice",
-      "goal": "https://www.instagram.com/reel/DdymLtwPzW0/?stkn=YWJ0M3IzNmJtb3k4",
-      "status": "completed",
-      "requires_approval": 0
-    }
-  ],
   "artifacts": [
     {
       "name": "council_verdict.json",
-      "bytes": 7763,
-      "mtime": 1795911431.123065
+      "bytes": 7762,
+      "mtime": 1795914628.9830651
     },
     {
       "name": "module_REVERSE_ENG_001.py",
@@ -943,6 +939,21 @@
       "mtime": 1795785670.9150574
     }
   ],
+  "approvals": [],
+  "plans": [],
+  "agents": {
+    "status": "not_instrumented",
+    "active": null,
+    "max": 3
+  },
+  "jarvis_messages": [],
+  "db": {
+    "tasks": 146,
+    "knowledge": 132,
+    "proposals_draft": 32,
+    "integrity": "ok"
+  },
+  "missions": [],
   "workers": {
     "status": "not_instrumented",
     "active": null,
@@ -965,11 +976,10 @@
     "status": "no_ledger",
     "verified_total": null
   },
-  "missions": [],
   "cloud": {
     "status": "workflow_pushed",
     "repo": "6666Hz01/atheria-core",
     "branch": "master"
   },
-  "state_hash": "208eb8608b9c"
+  "state_hash": "09417855c648"
 }
