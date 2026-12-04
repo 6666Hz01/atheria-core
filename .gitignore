@@ -8,3 +8,11 @@ __pycache__/
 *.pyc
 .env
 0
+atheria_env/
+atheria.db
+atheria.db-wal
+atheria.db-shm
+*.log
+nohup.out
+__pycache__/
+./~/

@@ -1,0 +1,34 @@
+name: gate-readonly
+on:
+  schedule: [{cron: "0 */6 * * *"}]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          set -euo pipefail
+          mkdir -p artifacts
+          python3 fetch_real.py
+          python3 count_verified.py | tee artifacts/metrics.json
+          python3 - <<'PY'
+          import json,sys
+          m=json.load(open("artifacts/metrics.json"))
+          if m.get("rejected"): print("rejected:",m["rejected"]); sys.exit(2)
+          if m.get("observations",0)<1: sys.exit(3)
+          print("observations=%s distinct_facts=%s drift=%s"%(
+            m["observations"],m["distinct_facts"],m["drift_fields"]))
+          PY
+      - run: git diff --exit-code -- fetch_real.py count_verified.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gate-${{ github.run_number }}
+          path: artifacts
+          if-no-files-found: error
